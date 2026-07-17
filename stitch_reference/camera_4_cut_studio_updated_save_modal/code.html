@@ -1,0 +1,204 @@
+<!DOCTYPE html><html class="dark" lang="ko" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&amp;family=Courier+Prime:wght@400;700&amp;family=Noto+Sans+KR:wght@400;700;900&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "tertiary-fixed": "#e8ddff",
+                "surface-tint": "#ffaaf9",
+                "on-secondary": "#00363a",
+                "inverse-on-surface": "#401a6f",
+                "surface": "#1e0041",
+                "primary-container": "#ff77ff",
+                "on-secondary-container": "#00686f",
+                "on-error-container": "#ffdad6",
+                "inverse-primary": "#a21ba8",
+                "surface-bright": "#492578",
+                "on-tertiary": "#39078f",
+                "on-secondary-fixed-variant": "#004f54",
+                "error": "#ffb4ab",
+                "on-tertiary-fixed": "#21005d",
+                "surface-dim": "#1e0041",
+                "background": "#1e0041",
+                "outline": "#9f8b9b",
+                "on-background": "#eddcff",
+                "secondary": "#d3fbff",
+                "secondary-fixed": "#7df4ff",
+                "on-surface": "#eddcff",
+                "on-primary-fixed-variant": "#7f0086",
+                "error-container": "#93000a",
+                "on-secondary-fixed": "#002022",
+                "surface-container": "#2f015d",
+                "on-tertiary-fixed-variant": "#502ca5",
+                "on-primary-fixed": "#37003a",
+                "on-tertiary-container": "#4a249f",
+                "primary-fixed-dim": "#ffaaf9",
+                "surface-container-low": "#290055",
+                "tertiary-container": "#b79eff",
+                "tertiary": "#d0bfff",
+                "primary-fixed": "#ffd6f8",
+                "surface-variant": "#452074",
+                "secondary-fixed-dim": "#00dbe9",
+                "outline-variant": "#524250",
+                "surface-container-highest": "#452074",
+                "surface-container-high": "#391268",
+                "on-primary-container": "#75007b",
+                "primary": "#ffadf9",
+                "surface-container-lowest": "#170035",
+                "on-primary": "#5a005f",
+                "on-surface-variant": "#d7c0d1",
+                "tertiary-fixed-dim": "#cfbdff",
+                "secondary-container": "#00eefc",
+                "on-error": "#690005",
+                "inverse-surface": "#eddcff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "window-padding": "12px",
+                "unit": "4px",
+                "margin-desktop": "32px",
+                "gutter": "16px",
+                "margin-mobile": "16px"
+        },
+        "fontFamily": {
+                "label-pixel": ["Courier Prime", "monospace"],
+                "headline-md": ["Space Grotesk", "Noto Sans KR"],
+                "body-sm": ["Space Grotesk", "Noto Sans KR"],
+                "display-lg": ["Space Grotesk", "Noto Sans KR"],
+                "body-lg": ["Space Grotesk", "Noto Sans KR"],
+                "display-mobile": ["Space Grotesk", "Noto Sans KR"]
+        },
+        "fontSize": {
+                "label-pixel": ["12px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "body-sm": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                "display-lg": ["72px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                "display-mobile": ["48px", {"lineHeight": "1.0", "fontWeight": "700"}]
+        }
+      },
+    },
+  }
+}catch(_e){}</script></head><body class="bg-background text-on-background min-h-screen pb-32 bg-surface-dim">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-4 md:px-margin-desktop h-14 bg-surface dark:bg-surface-container-lowest border-b-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">terminal</span>
+<h1 class="font-headline-md text-xl md:text-headline-md text-secondary italic uppercase tracking-tighter">KOVICUT</h1>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-on-surface overflow-hidden bg-primary-container">
+<img alt="User Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFZ6M4dVTsIfuXGjLUo8sgMT9etcIvFmMfbTm6-F-vV5aNwyZZbgEiPVeEK_yAuvbJMqPpkFhhPl4jj53ixostYEzCY-t43w24-JZN_qH43JAHKF7iC3dcNBPBkkHdrtBvYRgebLVcXbmf6NLxTQuTa0vD1b85V1UFiJfLToN-FHzPuSjozyxQK2hHMHdLAnyjDkewXkWfVkkeN7cPESqIqT045J1TLijuHm9h7GzU4FWjyoztqRiysHGITWhDUbQ0GUfCCb50Zps">
+</div>
+</header>
+<main class="pt-20 px-4 max-w-2xl mx-auto flex flex-col gap-8 pb-10 font-body-lg">
+<!-- 1. Frame Selection Area (Top) -->
+<section class="bg-surface-container pixel-border window-shadow overflow-hidden">
+<div class="bg-tertiary px-3 py-1 flex items-center justify-between border-b-2 border-black">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full border border-black bg-white"></div>
+</div>
+<span class="font-label-pixel text-label-pixel text-on-tertiary uppercase font-bold">Frame_Gallery.bin</span>
+</div>
+<div class="p-4 overflow-x-auto custom-scrollbar">
+<div class="flex gap-4 pb-2">
+<!-- Frame Option 1 -->
+<div class="min-w-[100px] aspect-[1181/1748] bg-primary-container border-4 border-black p-1 flex flex-col gap-1 cursor-pointer transition-all active:scale-95 ring-4 ring-primary">
+<img alt="Jeju Edition" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsxgJRTFbA0bEXYBKSUwH3SfmL-Kz-7ktRAefFUZV487ln4Nt_Bpw6fRDF1dHCq5nV5F7ZPNgVYk75lkemvtcSKJmkv7wHw0i9OC_ayspgHtLl1iHzOwlunO1FgF82Q0QG8Drq6K_28W18_9GAugKVpMWfzu07lw74XF2LyA-fEQjiwhG02J9NbeGbHa_DjhqOggSJWAPyLz9f-r9gSA6VZ0BnMkcCrTicjBJczG9fIH7oMSZ7en0TvfdI">
+</div>
+<!-- Frame Option 2 -->
+<div class="min-w-[100px] aspect-[1181/1748] bg-surface-container-highest border-2 border-black p-1 flex flex-col gap-1 cursor-pointer transition-all active:scale-95">
+<img alt="Da Nang Edition" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLtXbS9SLB_-xHj7fEigNlq6xXjnrTg7qYaU1ZPSNO-qx0JSiDikdc3uqFRSNYDR5IQtfb8qd5LLsNBEhuTqZeqL9PRNrC-pCXGd65x-z9CbU6QpFE_eyXOpSmJ9g5gwtAww6ESOXhdRkIt_jXVgnI32jYAdSWfbXRxEAiY-IMpxmPktQmHzjptUZzzjWhV3CwIwFNWwd-urHhj9yICeX9LE72cVnqEIsbc1j4aJk24AgvRosmmBfJ0Xbpg">
+</div>
+<!-- Frame Option 3 -->
+<div class="min-w-[100px] aspect-[1181/1748] bg-surface-container-highest border-2 border-black p-1 flex flex-col gap-1 cursor-pointer transition-all active:scale-95">
+<img alt="Night Edition" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuMiANsb4ltRWtDeIiYy6eR5GyVeuTeSgMdEMgThR0ueFGHN6fvAINhqpiTwsID1HA9EcHioA-aZJ_LvaFkQsqGI71A7ojCAp4RS1LmZDlu5_uDnRGMXHrc3kJ3lM2bnGOV3DJrwYgvYoO_J6nF2qpY3XfUttZiuhjanYgX6QvddOoz9aIsrTaUezYJvxNEirk-irnrHYcDdXS1a6mpF-APeAZbVjQUk3gLFpiOT9cdiKmUPPQxMU5kWeg">
+</div>
+<!-- Frame Option 4 -->
+<div class="min-w-[100px] aspect-[1181/1748] bg-surface-container-highest border-2 border-black p-1 flex flex-col gap-1 cursor-pointer transition-all active:scale-95">
+<img alt="Vapor Edition" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuAg1UMcF9VQEOEw3DEDio_AH-Nr1I3c-ob3WYXrwCEZ2Z6AW6vh993Evb4W0ZVHlrBxKSBj_6RCleBeigP78jbiXMPtJAabIqVkvvpqKcUP7iPZMJMyzOhrSZUK6ID3dR63Ws7U4fOfNEx0VXuL-OsUY6VHnnUVi7IDsJXngNWwR8i5fB1dVWxo4W-miKZATHScLw0Gxy8Gd6tNCnq2TYFGFScqDb8kRMNcDE-gND-QnLIQykeJ8aayg">
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Photo Slots Area -->
+<!-- 3. Result Preview -->
+<section class="flex flex-col items-center">
+<div class="bg-surface-container-high pixel-border window-shadow w-full max-w-[450px] overflow-hidden">
+<div class="bg-secondary px-3 py-1 flex items-center justify-between border-b-2 border-black">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full border border-black bg-error"></div>
+<div class="w-3 h-3 rounded-full border border-black bg-tertiary"></div>
+</div>
+<span class="font-label-pixel text-label-pixel text-on-secondary uppercase font-bold">Synthesis_Result.raw</span>
+</div>
+<div class="p-6 bg-surface-container-lowest">
+<div class="frame-preview-container mx-auto relative pixel-border overflow-hidden"><img alt="Jeju Edition Frame" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLsxgJRTFbA0bEXYBKSUwH3SfmL-Kz-7ktRAefFUZV487ln4Nt_Bpw6fRDF1dHCq5nV5F7ZPNgVYk75lkemvtcSKJmkv7wHw0i9OC_ayspgHtLl1iHzOwlunO1FgF82Q0QG8Drq6K_28W18_9GAugKVpMWfzu07lw74XF2LyA-fEQjiwhG02J9NbeGbHa_DjhqOggSJWAPyLz9f-r9gSA6VZ0BnMkcCrTicjBJczG9fIH7oMSZ7en0TvfdI"><div class="absolute inset-0 grid grid-rows-4 gap-2 p-[12%]"><div class="relative border-2 border-dashed border-primary/50 bg-black/20 flex flex-col items-center justify-center cursor-pointer hover:bg-black/40 transition-colors group"><input accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer z-10" type="file"><span class="material-symbols-outlined text-2xl text-primary/70 group-hover:scale-110 transition-transform">photo_camera</span><span class="font-label-pixel text-[8px] text-primary/70">SLOT 01</span></div><div class="relative border-2 border-dashed border-primary/50 bg-black/20 flex flex-col items-center justify-center cursor-pointer hover:bg-black/40 transition-colors group"><input accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer z-10" type="file"><span class="material-symbols-outlined text-2xl text-primary/70 group-hover:scale-110 transition-transform">photo_camera</span><span class="font-label-pixel text-[8px] text-primary/70">SLOT 02</span></div><div class="relative border-2 border-dashed border-primary/50 bg-black/20 flex flex-col items-center justify-center cursor-pointer hover:bg-black/40 transition-colors group"><input accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer z-10" type="file"><span class="material-symbols-outlined text-2xl text-primary/70 group-hover:scale-110 transition-transform">photo_camera</span><span class="font-label-pixel text-[8px] text-primary/70">SLOT 03</span></div><div class="relative border-2 border-dashed border-primary/50 bg-black/20 flex flex-col items-center justify-center cursor-pointer hover:bg-black/40 transition-colors group"><input accept="image/*" class="absolute inset-0 opacity-0 cursor-pointer z-10" type="file"><span class="material-symbols-outlined text-2xl text-primary/70 group-hover:scale-110 transition-transform">photo_camera</span><span class="font-label-pixel text-[8px] text-primary/70">SLOT 04</span></div></div><div class="absolute inset-0 bg-black/60 flex items-center justify-center z-20 opacity-0 pointer-events-none transition-opacity" id="countdown-overlay"><div class="text-center"><div class="text-primary font-headline-md text-7xl animate-bounce">3</div><div class="font-label-pixel text-secondary mt-4">SMILE! 📸</div></div></div></div>
+<div class="mt-6 flex flex-col gap-3"><button class="w-full py-3 bg-primary text-on-primary font-headline-md text-lg pixel-border flex items-center justify-center gap-2 active:scale-95 transition-transform"><span class="material-symbols-outlined">timer</span>타이머 촬영 시작</button><button class="w-full py-3 bg-secondary text-on-secondary font-headline-md text-lg pixel-border flex items-center justify-center gap-2 active:scale-95 transition-transform"><span class="material-symbols-outlined">photo_library</span>앨범에서 선택</button></div></div>
+</div>
+</section>
+<!-- 4. Memory Input Area -->
+<section class="bg-surface-container pixel-border window-shadow">
+<div class="bg-primary-container px-3 py-1 flex items-center justify-between border-b-2 border-black">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full border border-black bg-secondary"></div>
+<div class="w-3 h-3 rounded-full border border-black bg-surface"></div>
+</div>
+<span class="font-label-pixel text-label-pixel text-on-primary-container uppercase font-bold">Memory_Metadata.inf</span>
+</div>
+<div class="p-6 flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-pixel text-tertiary uppercase text-[10px]">오늘의 한마디</label>
+<input class="w-full bg-white border-2 border-black p-3 text-surface font-body-sm focus:outline-none focus:border-primary-container placeholder:text-on-surface-variant/40" placeholder="메시지를 입력하세요..." type="text">
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-pixel text-tertiary uppercase text-[10px]">Tags</label>
+<input class="w-full bg-white border-2 border-black p-3 text-surface font-body-sm focus:outline-none focus:border-primary-container placeholder:text-on-surface-variant/40" placeholder="#제주 #다낭 #친구 #여행 #픽셀아트" type="text">
+</div>
+<div class="flex flex-col gap-3 mt-2"><div class="flex items-center gap-1"><span class="material-symbols-outlined text-tertiary text-sm">info</span><label class="font-label-pixel text-tertiary uppercase text-[10px]">VISIBILITY:</label></div><div class="grid grid-cols-2 gap-2 p-1 bg-surface-container-lowest border-2 border-black"><button class="py-2 font-label-pixel text-on-primary bg-primary border-2 border-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">PRIVATE</button><button class="py-2 font-label-pixel text-on-surface-variant hover:bg-surface-container-high transition-colors shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">CLASS</button></div><p class="font-body-sm text-[10px] text-on-surface-variant/70 leading-tight">Private은 나만 Diary에서 볼 수 있어요. Class는 친구들이 Explore에서 사진 결과와 메모를 볼 수 있어요.</p></div><button class="w-full mt-4 py-4 bg-primary text-on-primary font-headline-md text-xl pixel-border flex items-center justify-center gap-3 active:scale-95 transition-transform shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]" onclick="document.getElementById('save-modal').classList.remove('hidden')"><span class="material-symbols-outlined">save</span>사진 저장하기</button></div>
+</section>
+<!-- 5. Storage Area (Bottom) -->
+<section class="bg-surface-container pixel-border window-shadow">
+</section><section class="bg-surface-container pixel-border window-shadow">
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-2 pb-safe h-20 bg-surface-container dark:bg-surface-container-high border-t-2 border-on-surface">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit hover:bg-secondary-container hover:text-on-secondary-container group transition-all" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-100">explore</span>
+<span class="font-label-pixel text-label-pixel">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit hover:bg-secondary-container hover:text-on-secondary-container group transition-all" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-100">auto_awesome</span>
+<span class="font-label-pixel text-label-pixel">Maker</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-unit shadow-[inset_2px_2px_0px_rgba(255,255,255,0.5)] active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">photo_camera</span>
+<span class="font-label-pixel text-label-pixel">Camera</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit hover:bg-secondary-container hover:text-on-secondary-container group transition-all" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-100">auto_stories</span>
+<span class="font-label-pixel text-label-pixel">Diary</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit hover:bg-secondary-container hover:text-on-secondary-container group transition-all" href="#">
+<span class="material-symbols-outlined mb-1 group-active:scale-90 duration-100">settings</span>
+<span class="font-label-pixel text-label-pixel">Setup</span>
+</a>
+</nav>
+<script class="">
+    // Simple file input visual feedback simulation
+    document.querySelectorAll('input[type="file"]').forEach(input => {
+        input.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    const parent = input.parentElement;
+                    const icon = parent.querySelector</script>
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/80 hidden" id="save-modal"><div class="w-full max-w-sm bg-surface-container pixel-border window-shadow overflow-hidden"><div class="bg-primary px-3 py-1 flex items-center justify-between border-b-2 border-black"><div class="flex gap-1.5"><div class="w-3 h-3 rounded-full border border-black bg-white"></div></div><span class="font-label-pixel text-label-pixel text-on-primary uppercase font-bold">SYSTEM MESSAGE</span></div><div class="p-6 flex flex-col gap-6"><p class="text-on-surface font-body-lg text-center">사진이 저장되었습니다.<br>저장된 사진을 Diary에서 확인하시겠습니까?</p><div class="flex flex-col gap-3"><button class="w-full py-3 bg-primary text-on-primary font-headline-md text-lg pixel-border active:scale-95 transition-transform">Diary에서 보기</button><button class="w-full py-3 bg-surface-container-highest text-on-surface font-headline-md text-lg pixel-border active:scale-95 transition-transform" onclick="document.getElementById('save-modal').classList.add('hidden')">계속 촬영하기</button></div></div></div></div>
+
+</body></html>

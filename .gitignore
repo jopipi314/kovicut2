@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+
+# Raw/scratch originals — the curated copies the app actually uses live in
+# src/assets/demo/.
+/demo/
+
+.env
+.env.local
+.env.*.local

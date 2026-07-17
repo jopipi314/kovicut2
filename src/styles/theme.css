@@ -1,0 +1,146 @@
+/*
+  KoviCut design tokens — "Cyber-Kawaii Retro-Pixel OS".
+  Source of truth: stitch_reference/cyber_kawaii_desktop/DESIGN.md
+  Every color, font, and component style used across the app should
+  read from these variables. Do not hard-code values in page files.
+*/
+:root {
+  /* ---- Color: surfaces (Midnight Grape) ---- */
+  --color-bg: #1e0041;
+  --color-surface: #1e0041;
+  --color-surface-lowest: #170035;
+  --color-surface-low: #290055;
+  --color-surface-container: #2f015d;
+  --color-surface-high: #391268;
+  --color-surface-highest: #452074;
+  --color-surface-bright: #492578;
+
+  /* ---- Color: brand ---- */
+  --color-primary: #ffadf9;
+  --color-primary-container: #ff77ff;
+  --color-on-primary: #5a005f;
+  --color-on-primary-container: #75007b;
+
+  --color-secondary: #d3fbff;
+  --color-secondary-container: #00eefc;
+  --color-on-secondary: #00363a;
+  --color-on-secondary-container: #00686f;
+
+  --color-tertiary: #d0bfff;
+  --color-tertiary-container: #b79eff;
+  --color-on-tertiary: #39078f;
+  --color-on-tertiary-container: #4a249f;
+
+  --color-error: #ffb4ab;
+  --color-error-container: #93000a;
+  --color-on-error: #690005;
+  --color-on-error-container: #ffdad6;
+
+  /* ---- Color: text ---- */
+  --color-text: #eddcff;
+  --color-text-muted: #d7c0d1;
+  --color-outline: #9f8b9b;
+  --color-outline-variant: #524250;
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  /* ---- Font ---- */
+  --font-family-display: "Space Grotesk", "Noto Sans KR", sans-serif;
+  --font-family-pixel: "Courier Prime", "Space Grotesk", monospace;
+  --font-size-xs: 10px;
+  --font-size-sm: 13px;
+  --font-size-base: 15px;
+  --font-size-md: 18px;
+  --font-size-lg: 22px;
+  --font-size-xl: 32px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 600;
+  --font-weight-bold: 700;
+  --line-height-base: 1.5;
+
+  /* ---- Layout ---- */
+  --app-max-width: 480px;
+  --header-height: 56px;
+  --bottom-nav-height: 76px;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 9999px;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  /* Hard, un-blurred pixel shadows instead of soft elevation */
+  --shadow-hard-sm: 2px 2px 0 0 #000;
+  --shadow-hard-md: 4px 4px 0 0 #000;
+  --shadow-hard-lg: 8px 8px 0 0 #000;
+  --shadow-glint: inset 2px 2px 0 rgba(255, 255, 255, 0.5);
+
+  --transition-fast: 100ms ease;
+  --transition-base: 180ms ease;
+
+  /* Repeating pixel-dot texture on the app background */
+  --bg-dot-pattern: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 0);
+  --bg-dot-size: 8px 8px;
+
+  /* ---- Header ---- */
+  --header-bg: var(--color-surface-lowest);
+  --header-text: var(--color-text);
+  --header-border: var(--color-black);
+  --header-logo-color: var(--color-secondary);
+  --header-icon-color: var(--color-primary);
+
+  /* ---- Bottom nav ---- */
+  --nav-bg: var(--color-surface-high);
+  --nav-border: var(--color-black);
+  --nav-item-color: var(--color-text-muted);
+  --nav-item-active-bg: var(--color-primary-container);
+  --nav-item-active-color: var(--color-on-primary-container);
+
+  /* ---- Button ---- */
+  --btn-radius: var(--radius-xl);
+  --btn-height: 50px;
+  --btn-height-sm: 38px;
+  --btn-border: 2px solid var(--color-black);
+
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-text: var(--color-on-primary);
+  --btn-secondary-bg: var(--color-secondary);
+  --btn-secondary-text: var(--color-on-secondary);
+  --btn-tertiary-bg: var(--color-tertiary);
+  --btn-tertiary-text: var(--color-on-tertiary);
+  --btn-ghost-bg: var(--color-surface-highest);
+  --btn-ghost-text: var(--color-text);
+  --btn-danger-bg: #9a3568;
+  --btn-danger-text: #ffffff;
+  --btn-disabled-bg: var(--color-surface-high);
+  --btn-disabled-text: var(--color-outline);
+
+  /* ---- Card / window panel ---- */
+  --panel-bg: var(--color-surface-container);
+  --panel-border: 2px solid var(--color-black);
+  --panel-radius: var(--radius-md);
+  --panel-shadow: var(--shadow-hard-md);
+  --panel-titlebar-bg: var(--color-secondary);
+  --panel-titlebar-text: var(--color-on-secondary);
+
+  /* ---- Input ---- */
+  --input-bg: var(--color-white);
+  --input-border: 2px solid var(--color-black);
+  --input-border-focus: var(--color-primary-container);
+  --input-radius: 0;
+  --input-height: 46px;
+  --input-text: #1e0041;
+  --input-placeholder: rgba(30, 0, 65, 0.4);
+
+  /* ---- Tabs ---- */
+  --tab-bg: var(--color-surface-low);
+  --tab-radius: var(--radius-xl);
+  --tab-text: var(--color-text-muted);
+  --tab-active-bg: var(--color-primary-container);
+  --tab-active-text: var(--color-on-primary-container);
+}

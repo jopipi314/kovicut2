@@ -1,0 +1,199 @@
+<!DOCTYPE html><html class="dark" lang="ko" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KOVICUT.EXE - Explore</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&amp;family=Courier+Prime:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            background-color: #1e0042;
+            background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 0);
+            background-size: 8px 8px;
+            overflow-x: hidden;
+        }
+
+        .pixel-border {
+            box-shadow: 
+                0 0 0 2px #000,
+                4px 4px 0 0 #000;
+        }
+
+        .bubble-press:active {
+            transform: scale(0.95);
+            box-shadow: 2px 2px 0 0 #000;
+        }
+
+        .puffy-button {
+            position: relative;
+            box-shadow: 4px 4px 0 0 #000;
+            transition: all 0.1s ease;
+        }
+        
+        .puffy-button::before {
+            content: '';
+            position: absolute;
+            top: 2px;
+            left: 2px;
+            right: 2px;
+            height: 40%;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 9999px;
+            pointer-events: none;
+        }
+
+        .window-header-dots {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            border: 1px solid #000;
+        }
+
+        @keyframes scanline {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+
+        .scanline {
+            width: 100%;
+            height: 2px;
+            background: rgba(162, 27, 168, 0.2);
+            position: absolute;
+            animation: scanline 4s linear infinite;
+            pointer-events: none;
+        }
+
+        .tab-active {
+            background-color: #ff77ff;
+            color: #75007b;
+            box-shadow: inset 2px 2px 0px rgba(255,255,255,0.5), 4px 4px 0px #000;
+        }
+        
+        .tab-inactive {
+            background-color: #2e015f;
+            color: #d7c0d1;
+            box-shadow: 4px 4px 0px #000;
+        }
+    </style>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {error: "#ffb4ab", "on-tertiary": "#39078f", "secondary-fixed": "#7df4ff", "on-secondary-fixed-variant": "#004f54", "error-container": "#93000a", "surface-container-low": "#1a1c1d", "on-secondary-container": "#00686f", "on-surface-variant": "#d7c0d1", surface: "#121315", "inverse-on-surface": "#2f3032", "surface-container-high": "#292a2c", "primary-fixed-dim": "#ffaaf9", primary: "#ffadf9", "surface-tint": "#ffaaf9", "surface-bright": "#38393b", "surface-variant": "#343537", "surface-container-lowest": "#0d0e10", "on-tertiary-fixed-variant": "#502ca5", "primary-fixed": "#ffd6f8", "surface-container": "#1e2021", "surface-dim": "#121315", "outline-variant": "#524250", "inverse-primary": "#a21ba8", "on-secondary": "#00363a", "on-primary-container": "#75007b", "surface-container-highest": "#343537", secondary: "#d3fbff", "inverse-surface": "#e3e2e4", "on-tertiary-fixed": "#21005d", "on-primary": "#5a005f", "primary-container": "#ff77ff", outline: "#9f8b9b", "tertiary-container": "#b79eff", "on-background": "#e3e2e4", "tertiary-fixed": "#e8ddff", "tertiary-fixed-dim": "#cfbdff", "on-primary-fixed": "#37003a", "on-primary-fixed-variant": "#7f0086", "secondary-container": "#00eefc", "on-surface": "#e3e2e4", tertiary: "#d0bfff", "on-error-container": "#ffdad6", "secondary-fixed-dim": "#00dbe9", background: "#121315", "on-tertiary-container": "#4a249f", "on-secondary-fixed": "#002022", "on-error": "#690005"}, borderRadius: {DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px"}, spacing: {unit: "4px", "margin-mobile": "16px", "window-padding": "12px", "margin-desktop": "32px", gutter: "16px"}, fontFamily: {"headline-md": ["Space Grotesk"], "display-lg": ["Space Grotesk"], "body-lg": ["Space Grotesk"], "body-sm": ["Space Grotesk"], "display-mobile": ["Space Grotesk"], "label-pixel": ["Courier Prime"], headline: ["Space Grotesk"], display: ["Space Grotesk"], body: ["Space Grotesk"], label: ["Courier Prime"]}, fontSize: {"headline-md": ["32px", {lineHeight: "1.2", fontWeight: "600"}], "display-lg": ["72px", {lineHeight: "1.0", letterSpacing: "-0.04em", fontWeight: "700"}], "body-lg": ["18px", {lineHeight: "1.5", fontWeight: "400"}], "body-sm": ["14px", {lineHeight: "1.4", fontWeight: "400"}], "display-mobile": ["48px", {lineHeight: "1.0", fontWeight: "700"}], "label-pixel": ["12px", {lineHeight: "1.0", fontWeight: "700"}]}}}};</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-body-lg text-on-surface pb-24">
+<!-- Top App Bar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile h-14 bg-surface dark:bg-surface-container-lowest border-b-2 border-on-surface shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<div class="flex items-center gap-2 text-primary dark:text-primary-fixed-dim">
+<span class="material-symbols-outlined text-headline-md">terminal</span>
+<h1 class="font-headline-md text-headline-md text-secondary dark:text-secondary-fixed italic uppercase tracking-tighter">KOVICUT</h1>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-on-surface bg-primary-container overflow-hidden hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] transition-all">
+<img class="w-full h-full object-cover" data-alt="A colorful and adorable 8-bit pixel art profile picture of a stylized cat wearing futuristic cyberpunk sunglasses. The cat has neon pink and blue fur with a playful expression. The background is a vibrant gradient of deep purple and electric lime green. The lighting is high-contrast, mimicking a retro computer screen aesthetic with subtle scanlines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-hpR_P72yFAYSVV9xj0hPubWGf7V0fUfPAvh_eHNMf5_yueBPFNL2rsHpz2OceeQVfJRRbpPwZZtBXWMgGWNorYlN6P41ViZgv3Zdawp9SFskbqIdb2awj-mYSVNHAGg-4a6hu6ebF3KlRXzhe8k5pxEkaHmHPXRBEKh8HbF1fhNUkQmcCqobKF-FTylkWYswzs4kfsuOeR4Vs28_CP-8QuAv30IOZ4z59XTPy4lNQV75vZG--tJqUJtqWeGds4Xw9UVvZLyuJPY">
+</div>
+</header>
+<main class="mt-20 px-margin-mobile max-w-4xl mx-auto"><div class="flex gap-2 mb-6">
+  <button class="flex-1 py-2 font-label-pixel text-sm rounded-xl border-2 border-on-surface uppercase tab-inactive">사진공유</button>
+  <button class="flex-1 py-2 font-label-pixel text-sm rounded-xl border-2 border-on-surface uppercase tab-active">프레임공유</button>
+</div>
+<!-- Search & Filter Window -->
+
+<!-- Content Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-8"><!-- Photo Share Card 1 --><article class="bg-surface border-2 border-on-surface pixel-border overflow-hidden flex flex-col group"><div class="bg-primary-container p-1 border-b-2 border-on-surface flex justify-between items-center"><span class="font-label-pixel text-[10px] text-on-primary-container px-2">PHOTO_RESULT_082.JPG</span></div><div class="relative aspect-[3/4] bg-surface-container-lowest overflow-hidden p-4"></div><div class="p-4 flex flex-col gap-3"><div class="flex items-center gap-3"><div class="w-8 h-8 rounded-full border-2 border-on-surface bg-secondary-container overflow-hidden"><img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-hpR_P72yFAYSVV9xj0hPubWGf7V0fUfPAvh_eHNMf5_yueBPFNL2rsHpz2OceeQVfJRRbpPwZZtBXWMgGWNorYlN6P41ViZgv3Zdawp9SFskbqIdb2awj-mYSVNHAGg-4a6hu6ebF3KlRXzhe8k5pxEkaHmHPXRBEKh8HbF1fhNUkQmcCqobKF-FTylkWYswzs4kfsuOeR4Vs28_CP-8QuAv30IOZ4z59XTPy4lNQV75vZG--tJqUJtqWeGds4Xw9UVvZLyuJPY"></div><div class="flex flex-col"><span class="font-label-pixel text-label-pixel text-primary">@jeju_lover</span><span class="font-label-pixel text-[10px] text-on-surface-variant">2024.05.24</span></div></div><div class="bg-white border-2 border-on-surface p-2"><p class="text-sm text-surface font-body-sm italic">"제주도에서 친구들이랑 인생네컷! 🍊"</p><div class="flex gap-2 mt-2"><span class="text-[10px] text-primary font-label-pixel">#JEJU</span><span class="text-[10px] text-secondary font-label-pixel">#FRIENDS</span></div></div></div></article><!-- Frame Share Card 1 --><article class="bg-surface border-2 border-on-surface pixel-border overflow-hidden flex flex-col group"><div class="bg-secondary-container p-1 border-b-2 border-on-surface flex justify-between items-center">
+  <span class="font-label-pixel text-[10px] text-on-secondary-container px-2">FRAME_JEJU_V2.PNG</span>
+  
+</div>
+<div class="relative aspect-[3/4] bg-surface-container-lowest overflow-hidden p-4">
+  <img alt="Shared frame template" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/AP1WRLsxgJRTFbA0bEXYBKSUwH3SfmL-Kz-7ktRAefFUZV487ln4Nt_Bpw6fRDF1dHCq5nV5F7ZPNgVYk75lkemvtcSKJmkv7wHw0i9OC_ayspgHtLl1iHzOwlunO1FgF82Q0QG8Drq6K_28W18_9GAugKVpMWfzu07lw74XF2LyA-fEQjiwhG02J9NbeGbHa_DjhqOggSJWAPyLz9f-r9gSA6VZ0BnMkcCrTicjBJczG9fIH7oMSZ7en0TvfdI">
+</div>
+<div class="p-4 flex flex-col gap-3">
+  <div class="flex items-center gap-3">
+    <div class="w-8 h-8 rounded-full border-2 border-on-surface bg-tertiary-container overflow-hidden">
+      <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-hpR_P72yFAYSVV9xj0hPubWGf7V0fUfPAvh_eHNMf5_yueBPFNL2rsHpz2OceeQVfJRRbpPwZZtBXWMgGWNorYlN6P41ViZgv3Zdawp9SFskbqIdb2awj-mYSVNHAGg-4a6hu6ebF3KlRXzhe8k5pxEkaHmHPXRBEKh8HbF1fhNUkQmcCqobKF-FTylkWYswzs4kfsuOeR4Vs28_CP-8QuAv30IOZ4z59XTPy4lNQV75vZG--tJqUJtqWeGds4Xw9UVvZLyuJPY">
+    </div>
+    <div class="flex flex-col flex-1"><div class="flex items-center justify-between"><span class="font-label-pixel text-label-pixel text-secondary">@pixel_artist</span><button class="h-6 px-2 flex items-center justify-center bg-surface border border-on-surface hover:bg-secondary-container transition-colors"><span class="font-label-pixel text-[10px] text-on-surface">저장</span></button></div><span class="font-label-pixel text-[10px] text-on-surface-variant">Layout: 4-CUT Vertical</span></div>
+  </div>
+  <div class="bg-white border-2 border-on-surface p-2">
+    <p class="text-sm text-surface font-label-pixel uppercase">JEJU_EDITION_V2</p>
+    <p class="text-[10px] text-on-surface-variant font-body-sm mt-1">Style: Cyber-Kawaii / Jeju Edition</p>
+  </div>
+  
+</div></article></div>
+</main>
+<!-- Bottom Nav Bar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-2 pb-safe h-20 bg-surface-container dark:bg-surface-container-high border-t-2 border-on-surface">
+<!-- Explore (Active) -->
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl p-unit shadow-[inset_2px_2px_0px_rgba(255,255,255,0.5)] w-16 h-16 active:scale-90 transition-transform duration-100" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">explore</span>
+<span class="font-label-pixel text-[10px] mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit w-16 h-16 hover:bg-secondary-container hover:text-on-secondary-container rounded-xl transition-colors active:scale-90 duration-100" href="#">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-label-pixel text-[10px] mt-1">Maker</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit w-16 h-16 hover:bg-secondary-container hover:text-on-secondary-container rounded-xl transition-colors active:scale-90 duration-100" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+<span class="font-label-pixel text-[10px] mt-1">Camera</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit w-16 h-16 hover:bg-secondary-container hover:text-on-secondary-container rounded-xl transition-colors active:scale-90 duration-100" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="font-label-pixel text-[10px] mt-1">Diary</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-unit w-16 h-16 hover:bg-secondary-container hover:text-on-secondary-container rounded-xl transition-colors active:scale-90 duration-100" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-pixel text-[10px] mt-1">Setup</span>
+</a>
+</nav>
+<!-- Micro-interaction Script -->
+<script>
+        // Tab switching logic (visual only)
+        const tabs = document.querySelectorAll('.tab-active, .tab-inactive');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('tab-active');
+                    t.classList.add('tab-inactive');
+                });
+                tab.classList.add('tab-active');
+                tab.classList.remove('tab-inactive');
+            });
+        });
+
+        // Like button toggle
+        const likeButtons = document.querySelectorAll('button .material-symbols-outlined');
+        likeButtons.forEach(icon => {
+            if (icon.textContent === 'favorite') {
+                icon.parentElement.addEventListener('click', () => {
+                    const isFilled = icon.style.fontVariationSettings.includes("'FILL' 1");
+                    icon.style.fontVariationSettings = isFilled ? "'FILL' 0" : "'FILL' 1";
+                    icon.classList.toggle('text-error');
+                });
+            }
+        });
+    </script>
+
+
+
+
+
+
+
+
+</body></html>

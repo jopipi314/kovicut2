@@ -1,0 +1,295 @@
+<!DOCTYPE html><html class="dark" lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#391268",
+                      "on-surface-variant": "#d7c0d1",
+                      "on-primary": "#5a005f",
+                      "error-container": "#93000a",
+                      "on-error-container": "#ffdad6",
+                      "surface-container-lowest": "#170035",
+                      "background": "#1e0041",
+                      "primary-fixed": "#ffd6f8",
+                      "surface": "#1e0041",
+                      "primary-fixed-dim": "#ffaaf9",
+                      "on-secondary-fixed-variant": "#004f54",
+                      "surface-variant": "#452074",
+                      "primary-container": "#ff77ff",
+                      "outline-variant": "#524250",
+                      "tertiary-fixed-dim": "#cfbdff",
+                      "on-primary-fixed-variant": "#7f0086",
+                      "on-background": "#eddcff",
+                      "on-tertiary-fixed-variant": "#502ca5",
+                      "on-error": "#690005",
+                      "on-tertiary-container": "#4a249f",
+                      "inverse-primary": "#a21ba8",
+                      "on-secondary-container": "#00686f",
+                      "surface-bright": "#492578",
+                      "secondary-fixed": "#7df4ff",
+                      "on-surface": "#eddcff",
+                      "surface-container-highest": "#452074",
+                      "primary": "#ffadf9",
+                      "on-tertiary-fixed": "#21005d",
+                      "inverse-on-surface": "#401a6f",
+                      "outline": "#9f8b9b",
+                      "on-tertiary": "#39078f",
+                      "secondary": "#d3fbff",
+                      "tertiary-container": "#b79eff",
+                      "on-secondary-fixed": "#002022",
+                      "on-primary-container": "#75007b",
+                      "surface-container": "#2f015d",
+                      "surface-tint": "#ffaaf9",
+                      "surface-dim": "#1e0041",
+                      "on-secondary": "#00363a",
+                      "error": "#ffb4ab",
+                      "surface-container-low": "#290055",
+                      "secondary-container": "#00eefc",
+                      "inverse-surface": "#eddcff",
+                      "on-primary-fixed": "#37003a",
+                      "tertiary-fixed": "#e8ddff",
+                      "tertiary": "#d0bfff",
+                      "secondary-fixed-dim": "#00dbe9"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "16px",
+                      "gutter": "16px",
+                      "window-padding": "12px",
+                      "unit": "4px",
+                      "margin-desktop": "32px"
+              },
+              "fontFamily": {
+                      "body-lg": ["Space Grotesk"],
+                      "label-pixel": ["Courier Prime"],
+                      "body-sm": ["Space Grotesk"],
+                      "headline-md": ["Space Grotesk"],
+                      "display-mobile": ["Space Grotesk"],
+                      "display-lg": ["Space Grotesk"]
+              },
+              "fontSize": {
+                      "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-pixel": ["12px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "display-mobile": ["48px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                      "display-lg": ["72px", {"lineHeight": "1.0", "letterSpacing": "-0.04em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="min-h-screen pb-24 text-on-surface bg-surface-dim">
+<!-- TopAppBar -->
+<header class="bg-surface-container-high border-b-4 border-surface-container-highest shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex justify-between items-center w-full px-margin-mobile h-16 sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-2xl">menu</span>
+<h1 class="font-display-mobile text-xl text-primary tracking-tighter">KOVICUT</h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-label-pixel text-secondary text-[10px]">VER_4.02</span>
+<span class="material-symbols-outlined text-primary text-2xl">account_circle</span>
+</div>
+</header>
+<main class="max-w-4xl mx-auto pt-6 space-y-6 px-margin-mobile">
+<!-- View Switcher -->
+<div class="bg-surface-container-low pixel-border p-1 flex rounded-xl">
+<button class="flex-1 py-2 rounded-lg bg-primary-container text-on-primary-container font-bold text-sm flex items-center justify-center gap-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+<span class="">달력보기 (CALENDAR)</span>
+</button>
+<button class="flex-1 py-2 rounded-lg text-on-surface-variant hover:text-secondary font-bold text-sm flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-sm">map</span>
+<span class="">지도보기 (MAP)</span>
+</button>
+</div>
+<!-- Window Container: Calendar -->
+<section class="bg-surface-container pixel-border rounded-lg overflow-hidden">
+<!-- Window Title Bar -->
+<div class="bg-secondary px-3 py-2 flex justify-between items-center border-b-2 border-black">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full bg-error border border-black"></div>
+<div class="w-3 h-3 rounded-full bg-primary border border-black"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-container border border-black"></div>
+</div>
+<span class="font-label-pixel text-on-secondary text-[10px] tracking-widest">CALENDAR_VIEW.APP</span>
+</div>
+<!-- Calendar Content -->
+<div class="p-4 bg-white"><div class="flex justify-between items-center mb-4">
+<button class="text-primary hover:text-secondary"><span class="material-symbols-outlined">chevron_left</span></button>
+<h2 class="font-headline-md text-xl text-black tracking-tighter">AUGUST 2026</h2>
+<button class="text-primary hover:text-secondary"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+<div class="grid grid-cols-7 gap-1 text-center"><div class="text-on-surface-variant font-label-pixel text-[8px] pb-2">SUN</div><div class="text-on-surface-variant font-label-pixel text-[8px] pb-2">MON</div><div class="text-on-surface-variant font-label-pixel text-[8px] pb-2">TUE</div><div class="text-on-surface-variant font-label-pixel text-[8px] pb-2">WED</div><div class="text-on-surface-variant font-label-pixel text-[8px] pb-2">THU</div><div class="text-on-surface-variant font-label-pixel text-[8px] pb-2">FRI</div><div class="text-on-surface-variant font-label-pixel text-[8px] pb-2">SAT</div><div class="h-10 flex items-center justify-center opacity-20 text-black text-xs">26</div><div class="h-10 flex items-center justify-center opacity-20 text-black text-xs">27</div><div class="h-10 flex items-center justify-center opacity-20 text-black text-xs">28</div><div class="h-10 flex items-center justify-center opacity-20 text-black text-xs">29</div><div class="h-10 flex items-center justify-center opacity-20 text-black text-xs">30</div><div class="h-10 flex items-center justify-center opacity-20 text-black text-xs">31</div><div class="h-10 flex items-center justify-center text-black text-xs">1</div><div class="h-10 flex items-center justify-center text-black text-xs">2</div><div class="h-10 flex flex-col items-center justify-center text-black text-xs"><span class="">3</span><span class="material-symbols-outlined text-[10px] text-black mt-0.5" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span></div><div class="h-10 flex items-center justify-center text-black text-xs">4</div><div class="h-10 flex items-center justify-center text-black text-xs">5</div><div class="h-10 flex items-center justify-center text-black text-xs">6</div><div class="h-10 flex items-center justify-center text-black text-xs">7</div><div class="h-10 flex items-center justify-center text-black text-xs">8</div><div class="h-10 flex items-center justify-center text-black text-xs">9</div><div class="h-10 flex items-center justify-center text-black text-xs">10</div><div class="h-10 flex flex-col items-center justify-center text-black text-xs"><span class="">11</span><span class="material-symbols-outlined text-[10px] text-primary-container mt-0.5" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span></div><div class="h-10 flex flex-col items-center justify-center text-black bg-primary-container text-on-primary-container rounded-full text-xs"><span class="">12</span></div><div class="h-10 flex items-center justify-center text-black text-xs">13</div><div class="h-10 flex items-center justify-center text-black text-xs">14</div><div class="h-10 flex items-center justify-center text-black text-xs">15</div><div class="h-10 flex items-center justify-center text-black text-xs">16</div><div class="h-10 flex items-center justify-center text-black text-xs">17</div><div class="h-10 flex items-center justify-center text-black text-xs">18</div><div class="h-10 flex items-center justify-center text-black text-xs">19</div><div class="h-10 flex items-center justify-center text-black text-xs">20</div><div class="h-10 flex items-center justify-center text-black text-xs">21</div><div class="h-10 flex items-center justify-center text-black text-xs">22</div><div class="h-10 flex items-center justify-center text-black text-xs">23</div><div class="h-10 flex items-center justify-center text-black text-xs">24</div><div class="h-10 flex items-center justify-center text-black text-xs">25</div><div class="h-10 flex items-center justify-center text-black text-xs">26</div><div class="h-10 flex items-center justify-center text-black text-xs">27</div><div class="h-10 flex items-center justify-center text-black text-xs">28</div><div class="h-10 flex items-center justify-center text-black text-xs">29</div><div class="h-10 flex items-center justify-center text-black text-xs">30</div><div class="h-10 flex items-center justify-center text-black text-xs">31</div></div></div>
+</section>
+<!-- Entry List Header -->
+<!-- Entry List -->
+<div class="space-y-4">
+<!-- Card 1 -->
+<article class="bg-surface-container-high pixel-border rounded-lg p-3 flex gap-4 transition-transform active:translate-y-1 cursor-pointer">
+<div class="w-24 h-36 bg-black rounded-sm overflow-hidden flex-shrink-0 border-2 border-black"><img alt="Jeju 4-cut photo strip showing three friends" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi7tGe97c3713XeUm0a-9IoPmpQ8iSTlwgdTfLgWaGyxnwbdGhJQJBgLJpPgBi8JlGmrocta_-L0spC89EDX2Wip4Ca6tDpXAXQQOGVTazcqNNDbpFkeFmhCm0Hbtrp3ggsxhxxIQ2cHq0LuGbi-ek8VqCiBYGW6EVeUqs90U6tSfefxis0gcflReZCKGSe5A8xxxNoomM0gu-Hc9Ce-QPhITUEWTGGl3px8JUQt4n1GbeS8QBXxWooH71pUDidvMN8DXTDE-MX5U"></div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-1">
+<span class="font-label-pixel text-[10px] text-secondary bg-secondary/20 rounded-sm px-2">2026.08.12 14:20 PM</span>
+<span class="px-2 py-0.5 bg-surface-container-lowest border border-black font-label-pixel text-[9px] text-primary">PRIVATE</span>
+</div>
+<p class="text-on-surface font-body-sm leading-tight mb-2">Jeju memories with friends! 🍊</p>
+<div class="flex gap-2"><span class="text-[10px] font-label-pixel text-primary font-bold">#Jeju</span><span class="text-[10px] font-label-pixel text-primary font-bold">#Travel</span><span class="text-[10px] font-label-pixel text-primary font-bold">#Summer2026</span></div>
+</div>
+<div class="flex justify-end gap-3 pt-2">
+<button class="puffy-button bg-secondary-container p-1 rounded hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-container text-lg">edit</span>
+</button>
+<button class="puffy-button bg-error p-1 rounded hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-on-error text-lg">delete</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-container-high pixel-border rounded-lg p-3 flex gap-4 transition-transform active:translate-y-1">
+<div class="w-24 h-36 bg-black rounded-sm overflow-hidden flex-shrink-0 border-2 border-black">
+<img alt="A retro-themed photo edit showing vibrant city lights and nostalgic pixel textures in Da Nang." class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtrcAQWKjTYBmUqUnPXsV69J3wqRBQirnkAHnjzM4iU_bHcpbFzh4Vfv_VEao0MdzXfPbhvUXGhZvuQykFSyrXymnZ5ccI3SZ6U4GHrgrjvycYMJXywb5SK_BeW94uM_xYOhq8WfS1Thle5aKPTcZRC90V7xLRqRV5XFEaVhlzh4R1EtP6GShYECcIvfsz4EOzEZ2xbxydC2hr6jJi0z5hTUZpHyTsKdcr6aWAr01c2hQJXyIDYABHTi8dTLw7iAybFmhNBKoG3aY">
+</div>
+<div class="flex flex-col justify-between flex-grow">
+<div>
+<div class="flex justify-between items-start mb-1">
+<span class="font-label-pixel text-[10px] text-secondary bg-secondary/20 rounded-sm px-2">2026.08.11 10:00 AM</span>
+<span class="px-2 py-0.5 bg-primary-container border border-black font-label-pixel text-[9px] text-on-primary-container">CLASS</span>
+</div>
+<p class="text-on-surface font-body-sm leading-tight mb-2">Retro vibes in Da Nang.</p>
+<div class="flex gap-2"><span class="text-[10px] font-label-pixel text-primary font-bold">#Retro</span><span class="text-[10px] font-label-pixel text-primary font-bold">#Vibe</span><span class="text-[10px] font-label-pixel text-primary font-bold">#DaNang</span><span class="text-[10px] font-label-pixel text-primary font-bold">#Travel</span></div>
+</div>
+<div class="flex justify-end gap-3 pt-2">
+<button class="puffy-button bg-secondary-container p-1 rounded hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-container text-lg">edit</span>
+</button>
+<button class="puffy-button bg-error p-1 rounded hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-on-error text-lg">delete</span>
+</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Map Section Glimpse (State Overlay Hint) -->
+<div class="relative bg-surface-container-low pixel-border rounded-lg overflow-hidden h-32 mt-8 opacity-60">
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe bg-surface-container-low border-t-4 border-surface-container-highest shadow-[0px_-4px_0px_0px_rgba(0,0,0,1)] rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:text-secondary active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="font-label-pixel text-[8px] mt-1">EXPLORE</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:text-secondary active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">palette</span>
+<span class="font-label-pixel text-[8px] mt-1">MAKER</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:text-secondary active:scale-95 transition-transform" href="#">
+<div class="bg-primary text-on-primary w-12 h-12 rounded-full flex items-center justify-center pixel-border-sm -mt-6 glow-pink">
+<span class="material-symbols-outlined text-3xl">photo_camera</span>
+</div>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-lg p-2 active:scale-95 transition-transform shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-label-pixel text-[8px] mt-1">DIARY</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:text-secondary active:scale-95 transition-transform" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-pixel text-[8px] mt-1">SETUP</span>
+</a>
+</nav>
+<!-- Floating Decoration Sprites -->
+<div class="fixed bottom-28 right-4 pointer-events-none opacity-40">
+<div class="animate-bounce">
+<span class="material-symbols-outlined text-4xl text-primary">auto_awesome</span>
+</div>
+</div>
+<script>
+        // Simple micro-interaction for entry cards
+        document.querySelectorAll('article').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.classList.add('shadow-[6px_6px_0px_0px_rgba(0,238,252,0.4)]');
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('shadow-[6px_6px_0px_0px_rgba(0,238,252,0.4)]');
+            });
+        });
+    </script>
+<div class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm" id="photo-modal">
+<div class="bg-surface-container pixel-border rounded-xl overflow-hidden max-w-md w-full shadow-[8px_8px_0px_0px_rgba(0,0,0,1)]">
+<!-- Modal Title Bar -->
+<div class="bg-secondary px-3 py-2 flex justify-between items-center border-b-2 border-black">
+<div class="flex gap-1.5">
+<div class="w-3 h-3 rounded-full bg-error border border-black"></div>
+<div class="w-3 h-3 rounded-full bg-primary border border-black"></div>
+<div class="w-3 h-3 rounded-full bg-secondary-container border border-black"></div>
+</div>
+<span class="font-label-pixel text-on-secondary text-[10px] tracking-widest">EDIT_ENTRY.EXE</span>
+<button class="text-on-secondary hover:scale-110 transition-transform" onclick="document.getElementById('photo-modal').remove()">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+</div>
+<!-- Modal Content -->
+<div class="p-4 space-y-4"><!-- Large Photo Preview (Read-only) -->
+<div class="pixel-border border-2 border-black rounded-sm overflow-hidden bg-black opacity-60">
+  <img alt="Detailed Jeju 4-cut photo" class="w-full h-auto object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuIgq3IVEbiIGLDH-aCABiyUrNDs23btqt23FsDP5q0CMTj9fY5MJ2DrVXufFvdpZJWkvIwCCeupE2eUsuZI2fOJNi_dVmpDxzmAk6Z39MEFIlgDL7ipu93opC5It32-9Lw0uaDkeshAewj5JSZ0otSU4m8KkY5T6BMh1l59c-bdREI7djFFPUKhmyR-G6f3wotJnVRWAM237cmv0s6SU4ICa-8SDXC0hpn1G7mF4URozvKZuknnaQhHOw">
+</div>
+
+<!-- Editable Fields -->
+<div class="space-y-4">
+  <!-- Date & Visibility -->
+  <div class="grid grid-cols-2 gap-4">
+    <div class="flex flex-col gap-1">
+      <label class="font-label-pixel text-[10px] text-secondary uppercase">Date</label>
+      <input type="text" value="2026.08.12" class="bg-surface-container-lowest border-2 border-black p-2 font-label-pixel text-xs text-on-surface focus:outline-none focus:border-primary">
+    </div>
+    <div class="flex flex-col gap-1">
+      <label class="font-label-pixel text-[10px] text-secondary uppercase">Visibility</label>
+      <div class="flex border-2 border-black rounded overflow-hidden">
+        <button class="flex-1 py-1 bg-primary text-on-primary font-label-pixel text-[10px] border-r-2 border-black">PRIVATE</button>
+        <button class="flex-1 py-1 bg-surface-container-lowest text-on-surface-variant font-label-pixel text-[10px]">CLASS</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Memo -->
+  <div class="flex flex-col gap-1">
+    <label class="font-label-pixel text-[10px] text-secondary uppercase">Memo</label>
+    <textarea rows="3" class="bg-surface-container-lowest border-2 border-black p-2 font-body-sm text-on-surface focus:outline-none focus:border-primary resize-none">Jeju memories with friends! 🍊</textarea>
+  </div>
+
+  <!-- Tags -->
+  <div class="flex flex-col gap-1">
+    <label class="font-label-pixel text-[10px] text-secondary uppercase">Tags</label>
+    <input type="text" value="#Jeju #Travel #Summer2026" class="bg-surface-container-lowest border-2 border-black p-2 font-label-pixel text-xs text-primary focus:outline-none focus:border-primary">
+  </div>
+</div>
+
+<!-- Action Buttons -->
+<div class="grid grid-cols-2 gap-4 pt-2">
+  <button class="puffy-button bg-surface-container-high py-2 rounded-lg border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex items-center justify-center gap-2 font-bold text-on-surface active:translate-y-1 active:shadow-none transition-all" onclick="document.getElementById('photo-modal').remove()">
+    <span class="material-symbols-outlined">close</span>
+    <span class="">CANCEL</span>
+  </button>
+  <button class="puffy-button bg-primary py-2 rounded-lg border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex items-center justify-center gap-2 font-bold text-on-primary active:translate-y-1 active:shadow-none transition-all">
+    <span class="material-symbols-outlined">save</span>
+    <span class="">SAVE&nbsp;</span>
+  </button>
+</div></div>
+</div>
+</div>
+
+
+
+
+
+
+
+</body></html>
