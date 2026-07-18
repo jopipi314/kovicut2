@@ -9,13 +9,32 @@ import { mockFrames } from './data/mockFrames.js'
 import { mockPhotos } from './data/mockPhotos.js'
 import { STORAGE_KEYS, loadState, saveState } from './utils/storage.js'
 
+const PAGE_IDS = ['explore', 'maker', 'camera', 'diary', 'setup']
+
+function getPageFromHash() {
+  const page = window.location.hash.replace('#', '')
+  return PAGE_IDS.includes(page) ? page : 'explore'
+}
+
 export default function App() {
-  const [currentPage, setCurrentPage] = useState('explore')
+  const [currentPage, setCurrentPage] = useState(() => getPageFromHash())
   // MVP submission build: seeded from localStorage if present, otherwise
   // falls back to the mock data — see src/utils/storage.js for the plan to
   // replace this with a real Django + PostgreSQL backend.
   const [frames, setFrames] = useState(() => loadState(STORAGE_KEYS.FRAMES, mockFrames))
   const [diaryEntries, setDiaryEntries] = useState(() => loadState(STORAGE_KEYS.DIARY_ENTRIES, mockPhotos))
+
+  useEffect(() => {
+    const handleHashChange = () => setCurrentPage(getPageFromHash())
+    window.addEventListener('hashchange', handleHashChange)
+    return () => window.removeEventListener('hashchange', handleHashChange)
+  }, [])
+
+  function navigateTo(page) {
+    if (!PAGE_IDS.includes(page)) return
+    window.location.hash = page
+    setCurrentPage(page)
+  }
 
   // Every mutation (create frame, save/delete/update-visibility diary entry)
   // already flows through setFrames/setDiaryEntries, so persisting here
@@ -49,10 +68,10 @@ export default function App() {
 
   const PAGES = {
     explore: { title: 'Explore', node: <Explore entries={diaryEntries} frames={frames} /> },
-    maker: { title: 'Maker', node: <Maker onCreateFrame={handleCreateFrame} onNavigate={setCurrentPage} /> },
+    maker: { title: 'Maker', node: <Maker onCreateFrame={handleCreateFrame} onNavigate={navigateTo} /> },
     camera: {
       title: 'Camera',
-      node: <Camera frames={frames} onSaveEntry={handleSaveDiaryEntry} onNavigate={setCurrentPage} />,
+      node: <Camera frames={frames} onSaveEntry={handleSaveDiaryEntry} onNavigate={navigateTo} />,
     },
     diary: {
       title: 'Diary',
@@ -70,7 +89,7 @@ export default function App() {
   const { title, node } = PAGES[currentPage]
 
   return (
-    <AppShell pageTitle={title} currentPage={currentPage} onNavigate={setCurrentPage}>
+    <AppShell pageTitle={title} currentPage={currentPage} onNavigate={navigateTo}>
       {node}
     </AppShell>
   )
